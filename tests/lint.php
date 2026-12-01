@@ -23,4 +23,4 @@ foreach (['src', 'tests'] as $dossier) {
     }
 }
 echo "----\n$compte fichier(s) verifie(s), $erreurs erreur(s)\n";
-exit($erreurs > 0 ? 1 : 0);
+exit($erreurs > 0 ? 1 : 0)
