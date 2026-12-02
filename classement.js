@@ -2,6 +2,7 @@ function calculerClassement(matchs) {
   const equipes = {};
   const get = nom => (equipes[nom] = equipes[nom] || { nom, j: 0, pts: 0, diff: 0 });
   for (const m of matchs) {
+    const a = get(m.dom), b = get(m.ext);
     a.j++; b.j++;
     a.diff += m.sd - m.se; b.diff += m.se - m.sd;
     if (m.sd > m.se) a.pts += 3;
