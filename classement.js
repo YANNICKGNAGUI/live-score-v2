@@ -9,12 +9,12 @@ function calculerClassement(matchs) {
     else if (m.sd < m.se) b.pts += 3;
     else { a.pts++; b.pts++; }
   }
-  return Object.values(equipes).sort((x, y) => y.pts - x.pts || y.diff - x.diff);
+  return Object.values(equipes).sort((x, y) => y.pts - x.pts || y.diff - x.diff)
 }
 function afficher() {
   const lignes = calculerClassement(MATCHS);
   document.querySelector("#classement tbody").innerHTML = lignes.map((e, i) =>
     `<tr><td>${i + 1}</td><td>${e.nom}</td><td>${e.j}</td><td>${e.pts}</td><td>${e.diff}</td></tr>`).join("");
-  document.getElementById("leader").textContent = "Leader : " + lignes[0].nom;
+  document.getElementById("leader").textContent = "Leader : " + lignes[0].nom
 }
-afficher();
+afficher()
