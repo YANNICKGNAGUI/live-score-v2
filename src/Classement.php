@@ -9,7 +9,7 @@ class Classement
         foreach ($matchs as $m) {
             foreach ([$m['dom'], $m['ext']] as $nom) {
                 if (!isset($equipes[$nom])) {
-                    $equipes[$nom] = ['nom' => $nom, 'j' => 0, 'pts' => 0, 'diff' => 0];
+                    $equipes[$nom] = ['nom' => $nom, 'j' => 0, 'pts' => 0, 'diff' => 0]
                 }
             }
             $equipes[$m['dom']]['j']++;
@@ -19,7 +19,7 @@ class Classement
             if ($m['sd'] > $m['se']) {
                 $equipes[$m['dom']]['pts'] += 3;
             } elseif ($m['sd'] < $m['se']) {
-                $equipes[$m['ext']]['pts'] += 3;
+                $equipes[$m['ext']]['pts'] += 3
             } else {
                 $equipes[$m['dom']]['pts'] += 1;
                 $equipes[$m['ext']]['pts'] += 1;
